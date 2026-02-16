@@ -29,3 +29,7 @@ pyinstaller --onefile --noconsole -n SpaceDodger src/main.py
 1. 推送代码到 GitHub。
 2. 在仓库的 **Actions** 中运行 `Build Windows exe` workflow。
 3. 构建完成后，在 workflow 详情页下载 `SpaceDodger-windows` artifact，里面包含 `SpaceDodger.exe`。
+
+## PR 测试记录
+
+- 本次提交用于验证仓库 `test` 分支可正常创建 Pull Request。
